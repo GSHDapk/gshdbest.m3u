@@ -1,17 +1,13 @@
 #EXTM3U
-#EXTINF:-1 group-title="NETSPOR MACLAR",Portland Trail Blazers - Memphis GrizzliesCANLI
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21207972.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Erzurumspor - Kocaelispor
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivebs2.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Beşiktaş - Samsunspor
+#EXTINF:-1 group-title="NETSPOR MACLAR",Beşiktaş - SamsunsporCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
 https://andro.evrenesoglu101.click/checklist/batutest.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Gençlerbirliği - Eyüpspor
+#EXTINF:-1 group-title="NETSPOR MACLAR",Beşiktaş - Samsunspor (Yedek)CANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamliveexn1.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Gençlerbirliği - EyüpsporCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
 https://andro.evrenesoglu101.click/checklist/androstreamlivebs2.m3u8
@@ -23,154 +19,62 @@ https://andro.evrenesoglu101.click/checklist/batutest.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
 https://andro.evrenesoglu101.click/checklist/androstreamliveexn1.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Yariş
+#EXTINF:-1 group-title="NETSPOR MACLAR",Yariş BaşliyorCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
 https://andro.evrenesoglu101.click/checklist/androstreamlivebs4.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",24 Erzincanspor - Ankaragücü
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivets.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Ankara Demir - Serik Bld.
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivets2.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Fenerbahçe - İstanbul Başakşehir
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivefb.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Fenerbahçe Tarfin - Trabzonspor
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivebs5.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Gebzespor - Aliağa FK
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivets4.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Kütahyaspor - Kahramanmaraş İstiklal
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivets3.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Batman Petrol - Keçiörengücü
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivebsm2.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Kayserispor - Bodrumspor
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivetrts.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Kayserispor - Bodrumspor (Yedek)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivebsm1.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Shamakhi - Kapaz
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivecbcs.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Kayseri Basket - Nesibe Aydin
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamliveht.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Genoa - Torino
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivess2.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Real Madrid - Morabanc Andorra
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivesm1.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Start Line
+#EXTINF:-1 group-title="NETSPOR MACLAR",Abu Dabi GPCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
 https://andro.evrenesoglu101.click/checklist/androstreamlivebs4.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Burnley - Preston
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivessplus1.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",52 Orduspor - Karacabey Bld.
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivets1.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Anadolu Efes - Türk Telekom
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivebs5.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Darmstadt 98 - Braunschweig
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivessplus1.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Karşiyaka - Eskişehirspor
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivets2.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Sakaryaspor - İnegölspor
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivets1.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",St.Pauli - Heidenheim
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivessplus1.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Wolfsburg - Magdeburg
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivessplus1.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Yariş Başliyor
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivebs4.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Abu Dabi GP
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivebs4.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Abu Dabi GP
+#EXTINF:-1 group-title="NETSPOR MACLAR",Abu Dabi GPCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
 https://andro.evrenesoglu101.click/checklist/androstreamliveidm.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Muğlaspor - Antalyaspor
+#EXTINF:-1 group-title="NETSPOR MACLAR",Muğlaspor - AntalyasporCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
 https://andro.evrenesoglu101.click/checklist/androstreamlivetrts.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Osasuna - Elche
+#EXTINF:-1 group-title="NETSPOR MACLAR",Osasuna - ElcheCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
 https://andro.evrenesoglu101.click/checklist/androstreamlivess1.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Ajax - Utrecht
+#EXTINF:-1 group-title="NETSPOR MACLAR",Ajax - UtrechtCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivessplus1.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Darüşşafaka - Gaziantep Basket
+https://andro.evrenesoglu101.click/checklist/androstreamlivech1500002577.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Darüşşafaka - Gaziantep BasketCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
 https://andro.evrenesoglu101.click/checklist/androstreamliveht.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",İlbank - Manisa BB
+#EXTINF:-1 group-title="NETSPOR MACLAR",İlbank - Manisa BBCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
 https://andro.evrenesoglu101.click/checklist/androstreamlivetrtsy.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Everton - Fulham
+#EXTINF:-1 group-title="NETSPOR MACLAR",Everton - FulhamCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivessplus1.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Lazio - Atalanta
+https://andro.evrenesoglu101.click/checklist/androstreamlivech1500002579.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Lazio - AtalantaCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
 https://andro.evrenesoglu101.click/checklist/androstreamlivess2.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Newcastle - Sunderland
+#EXTINF:-1 group-title="NETSPOR MACLAR",Newcastle - SunderlandCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivessplus1.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Sumqayit - Turan
+https://andro.evrenesoglu101.click/checklist/androstreamlivech1500002580.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Sumqayit - TuranCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
 https://andro.evrenesoglu101.click/checklist/androstreamlivecbcs.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Troyes - Lyon
+#EXTINF:-1 group-title="NETSPOR MACLAR",Troyes - LyonCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivessplus1.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Schalke 04 - Borussia Dortmund
+https://andro.evrenesoglu101.click/checklist/androstreamlivech1500002582.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Schalke 04 - Borussia DortmundCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivessplus1.m3u8
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21212132.m3u8
 #EXTINF:-1 group-title="NETSPOR MACLAR",Körfez Basket - Çayirova Bld.
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
@@ -327,478 +231,1046 @@ https://andro.evrenesoglu101.click/checklist/androstreamlivessplus1.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
 https://andro.evrenesoglu101.click/checklist/androstreamlivess1.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Long Beach - Santa Ana WindsCANLI
+#EXTINF:-1 group-title="NETSPOR MACLAR",St Pauli - HeidenheimCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208146.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",NEROCA - Godavari FCCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42423007.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Al Ittihad Kalba 23 - In The Letter 23CANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech42416587.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Virtien Mie - Reinmir AomoriCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211520.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Al Merreikh - BugeseraCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208228.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Kriasao Shinjuku - LizCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211556.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Musanze - MukuraCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208226.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Okinawa SV - Yokohama SCCCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211561.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Fajr Sepasi - Esteghlal KhuzestanCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208244.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Maruyasu Okazaki - Yokogawa MusashinoCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211591.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Sunrise - GorillaCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208241.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Thiam Hirakata - Minebea MitsumiCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211568.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Musongati - Aigle NoirCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208246.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Parceiro Nagano - Zweigen KanazawaCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211672.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Chambly - Furiani AglianiCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208223.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Montedio Yamagata - IwakiCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211819.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Chemie Leipzig - BFC DynamoCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208222.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Montedio Yamagata - Iwaki SCCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211907.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Celta Vigo II - MallorcaCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech42416777.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Maruyasu Okazaki - Yokogawa MusashinoCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211467.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Midtjylland - Silkeborg IFCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech42416815.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Okinawa SV - Yokohama SCCCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211462.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Neapolis - Episkopi F.C.CANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech42416821.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Tiamo Hirakata - Minebea Mitsumi FCCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211724.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Rapperswil-Jona - Neuchatel XamaxCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech42416825.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Veertien Mie - Reinmeer Aomori FCCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211578.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Wil 1900 - Etoile CarougeCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech42416789.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",V-Varen Nagasaki U-21 - Tokyo Verdy U-21CANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211576.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Black Bulls Maputo - USM AlgerCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech42416841.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Iron FC - Guardians FCCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211646.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",FC Nordsjaelland - LyngbyCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208450.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Sanfrecce Hiroshima - Vissel KobeCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211464.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Vejle - Hobro IKCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208456.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Nara Club - FC OsakaCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211542.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Fajr Sepasi - Esteghlal KhuzestanCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208545.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Gainare Tottori - Kagoshima United FCCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211531.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Sporting Escaldes - FC RangersCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208543.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Jeonbuk Hyundai Motors - Incheon United F.C.CANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211546.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Ben Gerdan - CA BizertinCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208538.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Gangwon - FC SeoulCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42423617.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Dedza Dynamos - MAFCO FCCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208535.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Daejeon Hana Citizen - Ulsan Hyundai FCCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42423431.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Silver Strikers - CIVO UnitedCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208537.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Sanfrecce Hiroshima - Vissel KobeCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42423433.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Ekhaya - Mighty Wanderers FCCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech42417245.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Gangwon FC - SeoulCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42423437.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Sporting Escaldes - FC RangersCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech42417403.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Jeonbuk Hyundai Motors - Incheon UnitedCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42423425.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Zalaegerszegi TE - Györi ETOCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech42417409.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Daejeon Citizen FC - Ulsan HyundaiCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211678.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",PFC Lokomotiv Plovdiv - Levski SofiaCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech42417407.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Kataller Toyama - Omiya ArdijaCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211662.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Lokomotiv Plovdiv - LevskiCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech42417435.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Vegalta Sendai - Shonan BellmareCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42423657.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Zalaegerszegi TE - Gyori ETOCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech42417437.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Kamatamare Sanuki - Fukushima UnitedCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42423689.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Pontedera - CorreggeseCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech42417433.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Renofa Yamaguchi - Roasso KumamotoCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21212056.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Union Brescia - Juventus IICANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech42417425.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Nara Club - FC OsakaCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211778.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Sarpsborg 08 - BrannCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech42417423.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Gainare Tottori - Kagoshima UnitedCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211743.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Bukovyna - Chornomorets OdessaCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech42417419.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Nagoya Grampus U-21 - Kawasaki Frontale U-21CANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211804.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Folgore Caratese - AlbinoLeffeCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech42417473.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Vissel Kobe U-21 - Urawa Red Diamonds U-21CANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211783.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",GIANA Erminio - NovaraCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech42417467.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Fagiano Okayama U-21 - FC Tokyo U-21CANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211779.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Ajax - UtrechtCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech42417469.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Sanfrecce Hiroshima (w) - Nagano Parceiro (w)CANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211705.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Go Ahead Eagles - TwenteCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech42416779.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Veracruz (3x3) - Olympus (3x3)CANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211708.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Pro Sesto - Pro PatriaCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208514.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Mercia+ - Franks+CANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21212011.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Picerno - Foggia CalcioCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208489.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Anshan - ErdosCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211770.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Trento AC - RenateCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208505.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Inter + - Union +CANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211781.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Cosenza Calcio - SalernitanaCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208480.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",CULTURE - DEVICECANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211773.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Ruch Chorzow - Puszcza NiepolomiceCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208416.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",V-Varen Nagasaki U21 - Tokyo Verdy U21CANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211767.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Ried - WSG TirolCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208254.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Bombers - MustangsCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211788.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",FC Eindhoven - Roda JC KerkradeCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208491.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Crew + - Minnesota +CANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211764.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Heracles Almelo - FC EmmenCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208415.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Schalke (Amatörler) - Werder (Amatörler)CANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211763.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Ajax - FC UtrechtCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208506.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Borussia Monchengladbach (Amatörler) - Ingolstadt 04 (Amatörler)CANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42423743.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Go Ahead Eagles - TwenteCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208507.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Hamburg (Amatörler) - Bayern (Amatörler)CANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42423749.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Ried - WSG TirolCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208363.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Heerenveen (Amatörler) - Den Haag (Amatörler)CANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42423909.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Wolfsberger AC - Austria LustenauCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208402.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",NEROCA - GodavariCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42423907.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Sarpsborg 08 - BrannCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208127.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Genoa+ - Malaga+CANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42423819.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Bukovyna Chernivtsi - Chornomorets OdesaCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208444.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Venlo (Amatörler) - AZ (Amatörler)CANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42423941.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Ruch Chorzow - Puszcza NiepolomiceCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208527.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Gent+ - Burgas+CANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42423867.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Heracles - EmmenCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208473.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Gloria (2x2) - Sapphire (2x2)CANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42423859.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",FC Eindhoven - Roda JCCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208522.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Legno - CachiCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42423861.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Caratese - UC AlbinoLeffeCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208451.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Ust Growling Tigers - Admu EaglesCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42423899.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Union Brescia - Juventus U-23CANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21207880.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Portland Trail Blazers - Memphis GrizzliesCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42423889.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",AS Giana Erminio - NovaraCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21207972.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Colorado - Colorado St.CANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42423891.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",AC Trento - AC RenateCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech42416327.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",9Dn Santiago Maria - RomaCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42423895.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",AZ Picerno ASD - FoggiaCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208180.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Saga Baluners - Simao Sansu EducacioCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42423873.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Cosenza - SalernitanaCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208256.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Supercats (Bayanlar) - Tasmania Jewels (Bayanlar)CANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42423879.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Legnago Salus - AC Virtus BolzanoCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208181.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Melbourne Tigers - Brisbane BulletsCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42424981.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",US Pontedera - CorreggeseCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208184.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",BB Albirex Niigata Rabbits (Bayanlar) - Ota Haneda Vickies (Bayanlar)CANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42424445.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Pro Sesto - Pro PatriaCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208314.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Toyota Antelopes (Bayanlar) - Fujitsu Red Wave (Bayanlar)CANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42424355.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Persiraja Banda Aceh - PSIS SemarangCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208302.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Geelong Venom (w) - Tasmania Jewels (w)CANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42423975.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Pogon Szczecin - Gornik ZabrzeCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech42416695.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Toyota Antelopes (w) - Fujitsu Red Wave (w)CANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211877.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Pogon Szczecin - Gornik ZabrzeCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech42416937.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Niigata Albirex Rabbits (w) - Tokyo Haneda Vickies (w)CANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42424087.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Virtus - MurataCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech42416961.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Kagoshima Rebnise - Earthfriends Tokyo ZCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211967.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Fiorita - Tre FioriCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208271.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",IPBL Leopards - IPBL CoyotesCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211969.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Juvenes Dogana - DomagnanoCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208353.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",UCLA Bruins - Gonzaga BulldogsCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211978.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Folgore - CosmosCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208397.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",UCLA - GonzagaCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211974.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Troyes - LyonCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech42417127.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Saga Ballooners - Shimane SusanooCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211911.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Macva Sabac - Radnik SurdulicaCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208400.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Saga Ballooners - Shimane Susanoo MagicCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211977.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Mladost Lucani - ZemunCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech42417133.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Daegu Pegasus - Samsung ThundersCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211981.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Gela - Nissa FCCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208501.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Fransa (TBL) - Finland (TBL)CANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21212228.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Maribor - RadomljeCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208455.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",KT Sonicboom - Jeonju KCC EgisCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211982.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Chirac - OutCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208502.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Omsk - SyktyvkarCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21212040.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Avellino - SüdtirolCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208453.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Suwon KT Sonicboom - Busan KCC EgisCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211938.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",AEP Paphos F.C. - Krasava ENYCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech42417337.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Daegu Korea Gas Corporation - Seoul Samsung ThundersCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21212019.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Borac Banja Luka - Siroki BrijegCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech42417335.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Cheboksary (Bayanlar) - Tambov (Bayanlar)CANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211989.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",FC Fredericia - HvidovreCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208472.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Sevastopol - EngelsCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21212000.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Vizela - FarenseCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208221.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Shinagawa City - YamaguchiCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211972.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Viktoria Plzen - TepliceCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208270.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",UC Irvine Anteaters - San Diego TritonsCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211985.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Cremonese - CatanzaroCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208006.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Fransa (TBL) - Finland (TBL)CANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211987.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",NK Varaždin - HNK GoricaCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208452.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Colorado Buffaloes - Colorado State RamsCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211993.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Sumqayit - Turan Tovuz PFCCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21207997.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Stavropol - SevastopolCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21212039.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",S.S. Lazio - Atalanta B.C.CANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208548.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",De Kuyper J - Chen Yan-ChengCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211902.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Asteras Tripolis - Kifisias FCCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208032.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Dev D P - Charusorn PCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211945.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Newcastle - SunderlandCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208026.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Sergey Guryanov - Pavel GushchinCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42424123.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Everton - FulhamCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208206.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Crowther K - Lomakin GCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42424125.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Lazio - AtalantaCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208370.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Elena Khadykina - Yana PrilepskayaCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42424137.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Troyes - LyonCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208393.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Evgeniy Tsybisov - Dmitry PelihCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42424155.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Asteras Tripolis - Kifisia FCCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208419.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Computer B - Sinha N-KCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42424223.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Avellino - FC SudtirolCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208474.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Dong Son-Chan - Aggarwal PCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42424209.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Cremonese - CatanzaroCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208470.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Hong Seong-Chan - Parth AggarwalCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42424307.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",NK Varazdin - HNK GoricaCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech42417273.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Dmitry Volkov - Denis KasyanovCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42424319.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Mladost Lucani - FK ZemunCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208429.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Çin - UkraynaCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42424295.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",FK Macva Sabac - Radnik SurdulicaCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208157.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Japonya - İspanyaCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42424287.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",FC Fredericia - Hvidovre IFCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208322.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",ABD (Bayanlar) - İtalya (Bayanlar)CANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42424333.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Spartak Moscow - Dynamo MoscowCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21207988.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",İtalya - ABDCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42424147.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",NK Maribor - NK RadomljeCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208148.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Fragolad Kagoshima - Sakai BlazersCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42424297.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Viktoria Plzen - TepliceCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208202.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Blue Cats - Osaka MarvelousCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42424303.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Vizela - FarenseCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208200.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Gunma Green Wings - SpringsCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42424277.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Pafos - Krasava ENYCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208199.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Hokkaido Yellow Stars - Shinshu Matsumoto TridentsCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42424371.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",North East United - Chennaiyin FCCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208201.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",PFU Blue Cats (w) - JT Marvelous (w)CANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42424343.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Borac Banja Luka - Siroki BrijegCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech42416733.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Gunma Bank Green Wings (w) - Hisamitsu Springs (w)CANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42424311.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Shirak - FC VanCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech42416731.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Ligare Sendai (w) - Breath Hamamatsu (w)CANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42424413.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",FK Sumgayit - Turan TovuzCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech42417037.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Brezilya (Bayanlar) - Japonya (Bayanlar)CANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42424411.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",SSD Citta di Gela - Nissa FCCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208268.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Wolfdogs Nagoya - Toray ArrowsCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42424789.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",La Fiorita - Tre FioriCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208372.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Ligare Sendai (Women) - Breath Hamamatsu (Women)CANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42424271.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Folgore Falciano - S.S. CosmosCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208352.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",İtalya - JaponyaCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42424281.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",S.S. Virtus Acquaviva - SS MurataCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208331.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Hiroshima Thunders - Suntory SunbirdsCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42424267.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Juvenes-Dogana - DomagnanoCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208524.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Kurobe Aqua Fairies - Aranmare YamagataCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42424289.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",FC Rotor Volgograd - FC Shinnik YaroslavlCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208521.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Tokyo Great Bears - Voreas HokkaidoCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211507.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",St. Pauli (Amatörler) - 1. Kaiserslautern (Amatörler)CANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208523.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Okayama Seagulls - Victorina HimejiCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21212198.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Flash - ExpressCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208519.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Astemo Rivale - AirybeesCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21212284.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Ganzhou - DalianCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208525.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Aleeza Aichi - Arrows ShigaCANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21212311.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Al Jahra - Al TadhamonCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208526.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Nakhonratchasima (Bayanlar) - Supreme Chonburi (Bayanlar)CANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21212144.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Al Jahra - Al Tadamon SCCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech21208485.m3u8
-#EXTINF:-1 group-title="NETSPOR MACLAR",Nakhon Ratchasima (w) - Supreme Chonburi (w)CANLI
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42424621.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Ben Guerdane - CA BizertinCANLI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
-https://andro.evrenesoglu101.click/checklist/androstreamlivech42417303.m3u8
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211642.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Leça - Vitoria Guimaraes IICANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21212202.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Dunajska Streda - SkalicaCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21212210.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Schalke 04 - Borussia DortmundCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21212132.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Schalke 04 - Borussia DortmundCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42424597.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",AFC Fylde - Luton TownCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42424631.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",DAC Dunajska Streda - MFK SkalicaCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42424753.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Leca FC - Vitoria Guimaraes IICANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42424737.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",ROCKET - ROBOTCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21212275.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",FK Mornar - FK DečićCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211645.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Apollon Kalythion - Egaleo F.C.CANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211655.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Legnago Salus - Virtus BolzanoCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21212324.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Cavalcante - ArecoCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21212305.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Sparta (Amatörler) - Willem (Amatörler)CANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21212251.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Sarakinos - AE KaritsasCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211748.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Bayer (Amatörler) - Eintracht (Amatörler)CANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21212197.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",MPAM - PanedessaikosCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211710.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Iraklis Thermaikou - Asteras Agiou NikolaouCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211684.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Brøndby IF - Odense BoldklubCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21212378.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Johhor - Selangor HornbillsCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211339.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Cb Islas Canarias - Nbf CastelloCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211303.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Athinaikos - Panathlitikos Sf SykeonCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211323.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Akhaltsikhe - RustaviCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211299.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Karatai - Itu DisputeCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211413.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Noobs - Miami MeatCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211424.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Neptunas - RsuCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211516.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Hba Marsky - Lappeenrannan NmkyCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211604.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Final Spor - OGM OrmansporCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211603.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Balıkesir BŞB - MKE AnkaragücüCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211602.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Karkkila - Aanekosken HuimaCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211605.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Dir Visit - HorsensCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211657.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Helsingin Nmky - Jyvaskyla Basketball AcademyCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211607.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Espoo Basket Team Ii - Leppavaaran PyrintoCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211617.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Hyvinkaan Ponteva - Kouvottaret AkatemiaCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211628.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Niko Basket - BC KyivCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211635.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Zwolle - Okapi AalstarCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211744.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Kerasusspor - Güngören DorukCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211697.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Landstede Zwolle - Okapi AalstarCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42423821.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Balikesir - MKE AnkaragucuCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42423537.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Fusion - ABI SnipersCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42423807.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Team Lemkem - Feeniks BasketCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211663.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Fusion Abidjan - Abi SnipersCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211737.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Csu Stiinta Bucuresti - Cs Targu JiuCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211822.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Harem Spor - Mersin SporCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211815.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Harem Spor - Mersin BSBCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42423963.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",CSU Stiinta Bucharest - CSM Targu JiuCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42423977.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Phoenix Hagen - Science City JenaCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211952.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Geneve Lplo - Nyon BasketCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21212068.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Kırklareli Bld Vefa İlaç (Bayanlar) - Emlak Konut (Bayanlar)CANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21212107.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Norrköping (Bayanlar) - Alvik Basket (Bayanlar)CANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21212060.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Beşiktaş Boa (Bayanlar) - Emlak Konut (Bayanlar)CANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21212052.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Cs Politehnica Iasi - Csu Ase BucurestiCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21212044.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Lugano Tigers U23 - Alte Kanti AarauCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21212077.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Anapa - MagadanCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211901.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Mitteldeutscher BC - ALBA BerlinCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211953.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Den Bosch - Limburg UnitedCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21212233.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Ewe Baskets Oldenburg - Gladiators TrierCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211950.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",EWE Baskets Oldenburg - Gladiators TrierCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42424233.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Mitteldeutscher SYNTAINICS MBC - ALBA BerlinCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42424239.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Phoenix Hagen - Jena BasketsCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42424237.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Heroes Den Bosch - Limburg UnitedCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42424799.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Polonia Warsaw - AZS Politechnika OpolskaCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42424593.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Nottingham Hoods - Reading RocketsCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42424525.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Besiktas (w) - Emlak Konut SK (w)CANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42424437.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Kirklareli Fen Bilimleri (w) - Emlak Konut Gelisim (w)CANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42424547.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Barsy Atyrau - BC AstanaCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42424493.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Norrkoping Dolphins (w) - Alvik Basket (w)CANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42424453.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Geneve Elite Basket (w) - Nyon Basket Feminin (w)CANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42424469.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Lugano Tigers U-23 - BC Alte Kanti AarauCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42424487.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Nottingham Hoads - Reading RocketsCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21212096.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Hibernians - DepiroCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21212157.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Tronche Meulan - Villeneuve LilleCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21212111.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Forest Of Hippos - Stanbic ShieldsCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21212101.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Ubi Graz - Jbsk GrazCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21212127.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Proteas - OlympiakosCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21212124.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Lipetsk - TulaCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21212035.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Hibernians - Depiro BCCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42424647.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Rzeszow Rzeszow - CrossCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21212172.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Urartu - HatisCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21212217.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Lattes Montpellier (Bayanlar) - ASVEL Lyon (Bayanlar)CANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21212256.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Agalatovo - Rpk Vysotsk Lukoil IiCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21212287.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Al Riyadi Beirut - BeirutCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42425121.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Zalgiris - RytasCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42424999.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Croatia (TBL) - Sırbistan (TBL)CANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21212335.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",India (TBL) - Uruguay (TBL)CANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21212345.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Pallacanestro Cantù - OpenjobMetis VareseCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21212399.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Lucija Ciric Bagaric Angelica Moratelli - Madeleine Brooks Dalayna HewittCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21210960.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Ruslan Bayramdurdiev - Sergey ErshovCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211811.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Nuria Brancaccio - Ilinca Dalina AmarieiCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211866.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Olga Malova - Kristina MasalskayaCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211926.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Cornelius Alexander Shalmi - Joaquin GuilleméCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21212069.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Niksa Arsic - Louis BowdenCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21212029.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Oskari Paldanius - Daniel BlazkaCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42424519.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Paldanius O. - Blazka DCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21212093.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Vitaliy Lavrentyev - Nikita VolkovCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21212155.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Moroney F - McHugh ECANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21212153.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Vrbenski M - Borisyuk MCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21212148.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Michael Vrbensky - Martin BorisioukCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42424629.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Clara Burel - Aliona FaleiCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21212176.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Clara Burel - Aliona FaleiCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42424685.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Sodertelge (Women) - Lule (Women)CANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211300.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",San Juste (g) - Gia UFP Kanarias (w)CANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211391.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Levski Sofia II - Phoenix SofiaCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211381.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Dudingen (Bayanlar) - Franche-Montagne (Bayanlar)CANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211408.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Parla Voley - VP MadridCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211402.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Ceske Budejovice U-20 - Colin U-20CANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211392.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Academy-Kazan - EnergostroyCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211532.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",GALATASARAY ISTANBUL - KUZEYBORU GENCLIKCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211486.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Hylte Halmstad - Hasthagen IFCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211595.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Bryansk (g) - CSKA Moskva (Bayanlar)CANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211577.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Blindheim IL - KFUM VoldaCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211637.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Blindheim IL - KFUM VoldaCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42423607.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Sorvagur (Women) - Drattur (Women)CANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211682.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",RVS LU (Women) - Bigbank Tartu (Women)CANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211975.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Gazprom-Yugra Surgut - BelogoryeCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211990.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Zenit Kazan (youth) - Dynamo Olimp (Youth)CANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211991.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",SAO JOSE DOS CAMPOS - UNIFUCAMPMONETE CARMELOCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211927.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Academia Sant Anna Messina (f) - Cremonese (w)CANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211944.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Karlsruhe - East Kazakhstan region BerlinCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21212014.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",TIF Viking II - Oldenborg IdretsselskabCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21212061.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Dynamo Anapa (Bayanlar) - Amur Tigresses (w)CANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21212030.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Oyte (f) - Eintracht Düsseldorf (w)CANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21212013.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Aris Thessaloniki (Bayanlar) - Zirinios (Bayanlar)CANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21212012.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Cucine Lube Civitanova - Trentino VolleyCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211923.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Zaksa Kędzierzyn-Koźle - Projekt WarsawCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21211951.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Cucine Lube Civitanova - Itas Trentino VolleyCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42424179.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",SSC Karlsruhe - VCO BerlinCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42424361.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",ZAKSA Kedzierzyn-Kozle	 - Projekt WarsawCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42424235.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",San Jose dos Campos - Azulim/Unifucamp/Monte CarmeloCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42424187.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Aris Thessaloniki VC (w) - ZAON Kifissia (w)CANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42424357.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Eimsbuttel TV - Tecklenburger Land VolleysCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42424963.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Al-Shamal - Al-SaddCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42424571.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",RVS/LU (w) - TU/Bigbank (w)CANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42424283.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",TIF Viking II - OldenborgCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42424455.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Al Shamal - Al Sadd SCCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21212119.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Dynamo Moscow (w) - Proton Saratov (Bayanlar)CANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21212223.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Wiesbaden (w) - Binder (g)CANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21212265.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Hamburg (Bayanlar) - Stuttgart (g)CANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21212255.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",VV Peelpush Meijel (Bayanlar) - Apollo 8 (Bayanlar)CANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21212253.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Peelpush (w) - Apollo 8 (w)CANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42424839.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Eimsbüttel - Tecklenburger LandCANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21212315.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Panionios (Bayanlar) - P.A.O.K. (Bayanlar)CANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech21212279.m3u8
+#EXTINF:-1 group-title="NETSPOR MACLAR",Panionios (w) - PAOK (w)CANLI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:referer=https://netsporcoamp.xyz/
+https://andro.evrenesoglu101.click/checklist/androstreamlivech42424891.m3u8
 #EXTINF:-1 group-title="NETSPOR CANLI",Bein Sports 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:referer=https://netsporcoamp.xyz/
